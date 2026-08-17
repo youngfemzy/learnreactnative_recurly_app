@@ -1,0 +1,26 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@theme {
+  --color-background: #fff9e3;
+  --color-foreground: #081126;
+  --color-accent: #ea7a53;
+  --color-card: #5558e7;
+  --color-border: rgba(0, 0, 0, 0.1);
+  --color-muted-foreground: rgba(0, 0, 0, 0.5);
+  --color-primary: #ea7a53;
+  --color-success: #2dd36f;
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg bg-blue-500 text-white font-semibold;
+  }
+
+  .card {
+    @apply p-4 rounded-lg shadow-md bg-white;
+  }
+}
